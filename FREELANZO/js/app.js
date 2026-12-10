@@ -14,7 +14,7 @@ const data = [
         rating: 4.9,
         bio: "Engaging short-form videos, explainers and polished edits.",
         pkg: "One edited video up to 60 seconds.",
-        img: "images/Amarjot2-Copy(2).jpeg"
+        img: "images/Amarjot2.jpeg"
     },
     {
         id: "m",
@@ -55,7 +55,7 @@ const data = [
         rating: 4.7,
         bio: "Bold thumbnails and posters.",
         pkg: "Two thumbnail concepts.",
-        img: "images/Ved.avif"
+        img: "images/Vedant.jpeg"
     },
     {
         id: "aa",
@@ -133,7 +133,7 @@ const data = [
         rating: 4.8,
         bio: "Crisp studio product shots and color-graded editorial visuals.",
         pkg: "Ten edited high-resolution product photos.",
-        img: "images/Mohit.jpeg"
+        img: "images/Mohit.png"
     },
     {
         id: "madhupriya",
