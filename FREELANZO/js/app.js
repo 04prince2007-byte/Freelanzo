@@ -14,7 +14,7 @@ const data = [
         rating: 4.9,
         bio: "Engaging short-form videos, explainers and polished edits.",
         pkg: "One edited video up to 60 seconds.",
-        img: "images/Amarjot2-Copy.jpg"
+        img: "images/Amarjot2-Copy(2).jpeg"
     },
     {
         id: "m",
